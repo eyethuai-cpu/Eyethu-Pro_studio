@@ -1,0 +1,6 @@
+cd eyethu-vercel
+git init
+git add .
+git commit -m "Eyethu Pro Radio Studio"
+git remote add origin https://github.com/eyethuai-cou/eyethu-pro.git
+git push -u origin main
